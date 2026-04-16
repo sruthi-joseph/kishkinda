@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Booking | Kishkinda Restaurant</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Yatra+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo" style="display: flex; align-items: center;"><img src="logo_final.png" alt="Kishkinda Logo"></a>
+        <nav class="nav-links">
+            <a href="menu.html">Menu</a>
+            <a href="private-hire.html">Private Hire</a>
+            <a href="community.html">Community</a>
+            <a href="our-story.html">Our Story</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html">Table Booking</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="online-order.html" class="btn-online-order">Online Order</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="sub-hero umber-section">
+            <div class="hero-content">
+                <h4 style="color: var(--color-caramel);">Planning a meal?</h4>
+                <h2 style="font-size: 3.5rem;">Secure your table today.</h2>
+                <p>Enjoy freshly prepared curries, tandoori delights, and aromatic spices.</p>
+            </div>
+        </section>
+
+            <div style="max-width: 800px; margin: 0 auto; text-align: center; position: relative; z-index: 5;">
+                <h2 style="margin-bottom: 2rem;">Unforgettable Experiences</h2>
+                <p style="margin-bottom: 5rem; font-size: 1.15rem; line-height: 1.8;">Indulge in the finest authentic Indian cuisine. Whether you're planning a cozy dinner, a family gathering, or a special celebration, our warm ambiance and flavorful dishes promise an unforgettable experience.</p>
+                
+                <div style="background:var(--color-coffee); color: var(--color-cream); padding: 4rem; border-radius: 40px; box-shadow: 0 30px 60px rgba(0,0,0,0.4); border: 2px solid rgba(250, 237, 195, 0.1); position: relative; overflow: hidden;">
+                     <!-- Accent vegetable in the form corner -->
+                    <div class="veg-cluster float-delay-1" style="bottom: -20px; right: -20px; transform: scale(0.5) rotate(-30deg); opacity: 0.3;">
+                         <div class="floating-ingredient leaf"><img src="assets/leaf.png" alt="Leaf"></div>
+                    </div>
+
+                    <h3 style="color: var(--color-caramel); margin-bottom: 1.5rem; font-size: 2rem;">Reservation Request</h3>
+                    <p style="font-size: 1rem; margin-bottom: 3rem; opacity: 0.8;">Please call us at <strong style="color: var(--color-caramel);">+44 743 651 4048</strong> or complete the request below.</p>
+                    
+                    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:1.5rem; text-align: left;">
+                        <div style="grid-column: span 2;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--color-caramel);">Full Name</label>
+                            <input type="text" placeholder="Your Name" style="padding:1.2rem; border:1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.05); color: white; border-radius:12px; width:100%; font-family: inherit;">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--color-caramel);">Preferred Date</label>
+                            <input type="date" style="padding:1.2rem; border:1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.05); color: white; border-radius:12px; width:100%; font-family: inherit;">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--color-caramel);">Preferred Time</label>
+                            <input type="time" style="padding:1.2rem; border:1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.05); color: white; border-radius:12px; width:100%; font-family: inherit;">
+                        </div>
+                        <button class="btn btn-primary" style="grid-column: span 2; padding: 1.5rem; margin-top: 1rem; font-size: 1.1rem;">Submit Reservation Request</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="umber-section">
+        <div class="footer-top umber-section">
+            <div class="footer-person"><div><h4>Coventry</h4><p style="font-size: 0.8rem; margin:0;">7-9 The Butts, CV1 3GJ</p></div></div>
+            <div class="footer-person"><div><h4>Dubai</h4><p style="font-size: 0.8rem; margin:0;">Abu Hail St, Deira</p></div></div>
+            <div class="footer-person"><div><h4>Sharjah</h4><p style="font-size: 0.8rem; margin:0;">Al Shiba Building, Al Nahda</p></div></div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Instagram</a></div>
+        </div>
+    </footer>
+</body>
+</html>
